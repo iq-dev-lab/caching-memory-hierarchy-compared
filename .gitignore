@@ -1,0 +1,122 @@
+# ===== Docker / Compose =====
+docker-compose.override.yml
+.docker/
+volumes/
+
+# ===== C / C++ (perf · CPU 캐시 실험) =====
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out
+a.out
+*.dSYM/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile.local
+
+# ===== perf / profiling 결과 =====
+perf.data
+perf.data.old
+perf.data.*
+*.perf
+flamegraph*.svg
+*.prof
+*.pprof
+*.trace
+callgrind.out.*
+cachegrind.out.*
+
+# ===== Python (실험 스크립트) =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# ===== Node.js (V8 IC 실험) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+package-lock.json.bak
+
+# ===== JVM (DB 부하 도구 등) =====
+*.class
+*.jar
+target/
+.gradle/
+
+# ===== 데이터베이스 덤프 / 실험 결과 =====
+*.sql.gz
+*.dump
+*.rdb
+*.aof
+dump.rdb
+appendonly.aof
+mysql-data/
+redis-data/
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== 로그 / 결과물 =====
+*.log
+logs/
+results/
+benchmarks/output/
+*.csv.tmp
+*.json.tmp
+trace-ic-*.txt
+
+# ===== 캐시 도구 임시 파일 =====
+.cache/
+*.cache
+hit-ratio-*.txt
+stampede-*.log
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+.fleet/
+.cursor/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===== 환경 변수 / 비밀 =====
+.env
+.env.local
+.env.*.local
+secrets/
+*.pem
+*.key
